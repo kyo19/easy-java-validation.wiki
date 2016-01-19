@@ -9,6 +9,7 @@ max - The max length of the field value. (Optional).
 To use min and max parameters, you will have to add <param> element in the <rule> element.
 
 Examples
+
 `<validations>`
 
         `<!-- String length validation for 'userFormValidation' -->`
